@@ -1,8 +1,8 @@
-I have multiple excel files lying under single folder. I want to import into seperate tables. I don't know the name of the files, the name of the first Sheet, nor the amount of columns. So here is at least one way to do it using SSIS.
+I have multiple excel files lying under a single folder. I want to import into separate tables. I don't know the name of the files, the name of the first Sheet, nor the number of columns. So here is at least one way to do it using SSIS.
 
 **Step 1: Add ForEach Loop Container**
 1. Before adding foreach loop container, create three user variables of type String - ErrorDesc, ExcelSheetName, ImportFilePath 
-1. Add for each loop container with following setting - 
+1. Add for each loop container with the following settings - 
 1. Enumerator - ForEach file enumerator 
 1. In folder settings, paste folder that you has all excel files
 1. In files settings, put *.xlsx
@@ -14,9 +14,12 @@ I have multiple excel files lying under single folder. I want to import into sep
 2. Now, Click on 'Edit Script'
 3. Replace content of Main() method with script in project "Script.cs"
 
-Note - Make sure you have installed Office driver for Excel connectivity 
-Suggestion - 
-1. To start with, first download 32 bit driver from here - https://www.microsoft.com/en-us/download/details.aspx?id=23734
+**Note** - Make sure you have installed Office driver for Excel connectivity 
+
+**Suggestion** - 
+1. To start with, first download and install 32 bit driver from here - https://www.microsoft.com/en-us/download/details.aspx?id=23734
 2. Configure SSIS project to run in 32 bit mode
-3. Run project and check if data is imported successfully
-4. If done, then install 64 bit driver and run ssis project for 64 bit 
+3. Run the project and check if data is imported successfully
+4. If done, then install 64 bit driver and run SSIS project for 64 bit and check
+
+Let me know if you are facing any issue in setting up things. 
