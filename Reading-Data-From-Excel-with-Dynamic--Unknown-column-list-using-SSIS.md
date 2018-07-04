@@ -12,7 +12,7 @@ I have multiple excel files lying under a single folder. I want to import into s
 **Step 2: Add a Script task inside ForEach Loop Container**
 1. Double click on Script task and set ReadOnlyVariables for User::ImportFilePath, and set ReadWriteVariables for User::ErrorDesc,User::ExcelSheetName
 2. Now, Click on 'Edit Script'
-3. Replace content of Main() method with script in project "Script.cs"
+3. Replace the content of Main() method with script in project "Script.cs"
 
 **Note** - Make sure you have installed Office driver for Excel connectivity 
 
